@@ -13,10 +13,10 @@ const cairo = Cairo({ subsets: ['arabic', 'latin'], display: 'swap', variable: '
 
 export const metadata = {
   metadataBase: new URL(siteUrl),
-  title: 'Ibrahim Alkabsi — Creative Web Developer & Systems Architect',
+  title: 'Ibrahim Alkabsi — Creative Web Designer & AI-Assisted Developer',
   description:
-    'Engineering high-performance web applications, automated commerce systems, and fluid digital experiences.',
-  keywords: ['Ibrahim Alkabsi', 'Web Developer', 'Systems Architect', 'Frontend Engineer', 'Next.js', 'React'],
+    'I turn business ideas into polished digital experiences — handling everything from concept and visual design to copywriting, AI-assisted website development, and deployment.',
+  keywords: ['Ibrahim Alkabsi', 'Creative Web Designer', 'AI-Assisted Developer', 'Salla Storefronts', 'UI Design', 'Visual Production'],
 };
 
 export default async function RootLayout({ children }) {

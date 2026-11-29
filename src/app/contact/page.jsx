@@ -11,7 +11,8 @@ export default function ContactPage() {
   const { t, isRTL } = useLanguage();
 
   const emailAddress = 'aalkbsy956@gmail.com';
-  const phoneNumber = '0534657849';
+  const phoneNumber = '+966 53 465 7849';
+  const phoneHref = 'tel:+966534657849';
   const instagramHandle = '@ibr._19';
 
   const handleCopyEmail = async () => {
@@ -49,7 +50,7 @@ export default function ContactPage() {
     {
       label: t('contact.channels.phone'),
       value: phoneNumber,
-      href: `tel:${phoneNumber}`,
+      href: phoneHref,
       icon: Phone,
     },
     {

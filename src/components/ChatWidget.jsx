@@ -45,9 +45,9 @@ export default function ChatWidget({ isOpen, onDismiss }) {
     if (isOpen && !isGenerating && document.activeElement === document.body) inputRef.current?.focus();
   }, [isGenerating, isOpen]);
   const suggestedQueries = dict?.chat?.suggestions || [
-    'What technical stack does Ibrahim specialize in?',
-    'Tell me about his Salla e-commerce architecture',
-    'How does he bridge code and visual geometry?',
+    'What tools does Ibrahim use to design and build websites?',
+    'Tell me about his Salla storefront work',
+    'How does he handle a website from concept to launch?',
   ];
 
   // Scroll to bottom when new messages arrive
